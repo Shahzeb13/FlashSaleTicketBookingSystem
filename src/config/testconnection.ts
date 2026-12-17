@@ -11,3 +11,11 @@ async function testDBConnection(){
 
 
 testDBConnection();
+
+//refactor this ! cause evertime a file improt
+// this function. it wil create a new pool!
+//turn it into object
+
+
+//before i refactor this ! i gotta learn what
+//creating multiple connections casue
